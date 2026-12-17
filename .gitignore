@@ -2,8 +2,11 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/
+data/*
+!data/deployment_config.json
 models/
 api/
 loadtest/
 .env
+mlruns/
+mlflow.db

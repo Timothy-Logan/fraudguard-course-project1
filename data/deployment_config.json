@@ -1,0 +1,15 @@
+{
+  "app_path": "/Users/timothyjameslogan/ConCourseProj/api/app.py",
+  "dockerfile_path": "/Users/timothyjameslogan/ConCourseProj/api/Dockerfile",
+  "model_features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest"
+  ],
+  "deployment_target": "Local Docker (App Runner blocked on AWS free plan)",
+  "compose_file": "/Users/timothyjameslogan/ConCourseProj/api/docker-compose.yml",
+  "k8s_manifest_file": "/Users/timothyjameslogan/ConCourseProj/api/k8s-deployment.yaml",
+  "teardown_confirmed": true
+}
